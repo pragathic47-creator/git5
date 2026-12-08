@@ -1,1 +1,2 @@
 Added user informationAdded login functionality
+Fixed login validation
