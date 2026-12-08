@@ -1,3 +1,4 @@
-Added user informationAdded login functionality
+Added user information
+Added login functionality
 Fixed login validation
 Updated project documentation
